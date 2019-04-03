@@ -5,7 +5,7 @@ Welcome to the SampleOfPluginSoftware wiki!
 * 下記のサイトを参考にし、atlassian SDKを入れるとよい
   * https://developer.atlassian.com/server/framework/atlassian-sdk/set-up-the-atlassian-plugin-sdk-and-build-a-project/
 
-* プラグインはJavaのOSGiを利用している
+* プラグインはJavaのOSGiフレームワークを利用している
 
 ### JIRA Softwareモジュールの挿入
 
